@@ -30,9 +30,10 @@ Sistema completo de gestão académica migrado de uma arquitetura **monolítica 
 
 ### Instalação e Execução
 
-1. **Navegar até ao diretório do projeto:**
+1. **Clonar o repositório e entrar na pasta:**
 ```bash
-cd "c:\Users\Huawei\OneDrive\Ambiente de Trabalho\Universidade\Programação Web\Trabalhos\ipca-gestao-academica-node"
+git clone https://github.com/Simaoc2001/ipca-gestao-academica-node.git
+cd ipca-gestao-academica-node
 ```
 
 2. **Instalar dependências (se não estiver feito):**
