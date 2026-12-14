@@ -2,7 +2,8 @@ const { MongoClient } = require('mongodb');
 const mysql = require('mysql2/promise');
 const bcrypt = require('bcryptjs');
 
-const mongoUri = "mongodb://a35705_db_user:simaopedro@ac-lzdkvxi-shard-00-00.ottvzzm.mongodb.net:27017,ac-lzdkvxi-shard-00-01.ottvzzm.mongodb.net:27017,ac-lzdkvxi-shard-00-02.ottvzzm.mongodb.net:27017/?ssl=true&replicaSet=atlas-ou68hs-shard-0&authSource=admin&appName=Cluster0";
+require('dotenv').config();
+const mongoUri = process.env.MONGODB_URI;
 
 const pool = mysql.createPool({
     host: 'localhost',
